@@ -4,5 +4,8 @@
     "mysql": "^2.18.1",
     "path": "^0.12.7",
     "react-router-dom": "^7.9.6"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
